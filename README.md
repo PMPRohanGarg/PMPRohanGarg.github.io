@@ -9,7 +9,7 @@ Live site: https://pmprohangarg.github.io/
 | `index.html` | Page content |
 | `assets/css/styles.css` | Styles, dark and light themes |
 | `assets/js/main.js` | Animations, counters, filters, theme switch |
-| `assets/docs/` | CV for download |
+| `assets/Rohan_Garg_CV.pdf` | CV for download |
 
 ## Editing
 
